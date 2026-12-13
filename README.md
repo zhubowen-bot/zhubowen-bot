@@ -10,7 +10,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=700&size=26&pause=900&color=F97316&center=true&vCenter=true&width=760&height=60&lines=%E6%8A%8A%E4%B8%8D%E5%B1%9E%E4%BA%8E%E8%BF%99%E5%8F%B0%E8%AE%BE%E5%A4%87%E7%9A%84%E4%B8%9C%E8%A5%BF%EF%BC%8C%E7%A1%AC%E5%A1%9E%E8%BF%9B%E5%8E%BB%E3%80%82" alt="把不属于这台设备的东西，硬塞进去。" />
 
-<sub>把电脑 Agent 塞进手机 · 把 HTML 塞进 HAP · 把确定性塞进玄学</sub>
+<sub>把电脑 Agent 塞进手机 · 把 HTML 塞进 HAP · 把确定性塞进玄学 · 把华为分享塞给非华为电脑</sub>
 
 <br/><br/>
 
